@@ -19,7 +19,7 @@ This section does not teach you how to code or use Nextflow workflows. To get st
 
 **Intermediate**
 
-- [Nextflow on HPC](https://zenodo.org/records/17694728)
+- [Nextflow on HPC](https://sydney-informatics-hub.github.io/nextflow-hpc-workshop/)
 - [Customising nf-core](https://zenodo.org/records/20453332)
 
 
