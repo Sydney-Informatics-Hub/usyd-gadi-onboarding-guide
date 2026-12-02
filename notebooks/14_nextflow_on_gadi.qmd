@@ -10,7 +10,7 @@ from: markdown+emoji
 
 [Nextflow](https://www.nextflow.io/) is a workflow language that enables scalable and portable scientific workflows. 
 
-This section does not teach you how to code or use Nextflow workflows. To get started learning Nextflow, we recommend the following training:
+This page is designed as a reference for experienced Nextflow users requiring to run pipelines on Gadi. It covers HPC and Gadi-specific requirements to configure and run your pipelines on Gadi. To get started learning Nextflow, we recommend the following training:
 
 **Introductory**
 
