@@ -20,7 +20,7 @@ This section does not teach you how to code or use Nextflow workflows. To get st
 **Intermediate**
 
 - [Nextflow on HPC](https://sydney-informatics-hub.github.io/nextflow-hpc-workshop/)
-- [Customising nf-core](https://zenodo.org/records/20453332)
+- [Customising nf-core](https://sydney-informatics-hub.github.io/customising-nfcore-workshop-2026/)
 
 
 Instead, this section describes details you will need to know to run Nextflow workflows on NCI Gadi HPC. 
