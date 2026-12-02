@@ -14,7 +14,7 @@ This section does not teach you how to code or use Nextflow workflows. To get st
 
 **Introductory**
 
-- [Nextflow training](https://training.nextflow.io/latest/)
+- [Seqera's Nextflow training](https://training.nextflow.io/latest/)
 - [Nextflow for the life sciences](https://sydney-informatics-hub.github.io/hello-nextflow-2025/)
 
 **Intermediate**
