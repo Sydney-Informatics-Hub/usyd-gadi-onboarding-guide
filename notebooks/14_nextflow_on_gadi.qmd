@@ -88,7 +88,7 @@ Many public Nextflow workflows include test datasets. In some cases, the test da
 
 Nextflow generates a large number of iNodes into the `work` directory. Periodic cleanup may be required to keep your project under its iNode allocation. In order to benefit from Nextflow's `resume` feature, certain files must remain in `work`. For this reason, care when cleaning up the work directory is warranted. For example, cleanup the Nextflow `work` directory after a run is successful and the results are backed up to RDS. 
 
-You can also use the `nextflow clean` command to clean only specific runs, for example those that have failed or were using test datasets. 
+You can also use the [`nextflow clean` command](https://docs.seqera.io/nextflow/reference/cli/clean) to clean only specific runs, for example those that have failed or were using test datasets. 
 
 ## Ways to run a workflow 
 
